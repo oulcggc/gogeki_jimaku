@@ -6,7 +6,7 @@ from pptx.enum.text import MSO_AUTO_SIZE, PP_ALIGN
 import pandas as pd
 
 def create_presentation(text_list, image_paths, output_file="output_presentation_new.pptx"):
-    prs = Presentation()
+    prs = Presentation
 
     # スライドサイズ設定
     prs.slide_width = Inches(13.3334646)
